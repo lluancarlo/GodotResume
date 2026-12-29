@@ -21,6 +21,7 @@ func close() -> void:
 
 func open_link() -> void:
 	if not link.is_empty():
+		GameData.track("company_link_click", {"link": link})
 		OS.shell_open(link)
 
 #== SIGNAL FUNCTIONS

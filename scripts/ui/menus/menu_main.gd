@@ -32,9 +32,11 @@ func _on_options_pressed() -> void:
 func _on_linked_in_pressed() -> void:
 	click.emit()
 	if not linkedin_link.is_empty():
+		GameData.track("linkedin_click")
 		OS.shell_open(linkedin_link)
 
 func _on_github_pressed() -> void:
 	click.emit()
 	if not github_link.is_empty():
+		GameData.track("github_click")
 		OS.shell_open(github_link)

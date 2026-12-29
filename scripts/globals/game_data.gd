@@ -26,3 +26,8 @@ var pickups_done : Array[int] = []
 #== FUNCTION
 func _ready() -> void:
 	is_mobile = OS.has_feature("web_android") or OS.has_feature("web_ios")
+
+func track(event: String, params: Dictionary = {}) -> void:
+	if OS.has_feature("web"):
+		JavaScriptBridge.eval("window.parent.gtag?.('event', %s, %s)" % \
+			[JSON.stringify(event), JSON.stringify(params)])

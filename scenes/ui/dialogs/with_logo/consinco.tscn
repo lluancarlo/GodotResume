@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://dcdlodypf3vm3"]
+[gd_scene format=3 uid="uid://dcdlodypf3vm3"]
 
 [ext_resource type="PackedScene" uid="uid://cl5cbv0pf7v4m" path="res://scenes/ui/dialogs/with_logo/base_dialog_with_logo.tscn" id="1_figud"]
 [ext_resource type="Texture2D" uid="uid://84asb6us11q5" path="res://assets/img/totvs-logo.png" id="2_gl8k5"]
 
-[node name="Consinco" instance=ExtResource("1_figud")]
+[node name="Consinco" unique_id=1534723718 instance=ExtResource("1_figud")]
 offset_top = -284.0
 offset_bottom = 284.0
 link = "https://consinco.com.br/"

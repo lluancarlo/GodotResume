@@ -81,6 +81,7 @@ func _physics_process(_delta: float) -> void:
 					return
 				current_dialog = popup
 				current_dialog.open()
+				GameData.track("cv_section_open", {"section": current_dialog.name})
 				GameData.can_drive = false
 
 func open_ui(ui: Control, play_sound: bool = true) -> void:
